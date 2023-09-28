@@ -123,6 +123,9 @@
   <data name="AnalysisStepLabel" xml:space="preserve">
     <value>Analysis step</value>
   </data>
+  <data name="AttackModeCaption" xml:space="preserve">
+    <value>Change the attack mode</value>
+  </data>
   <data name="BestListLabel" xml:space="preserve">
     <value>Best list</value>
   </data>
@@ -131,6 +134,9 @@
   </data>
   <data name="CiphertextTooltip" xml:space="preserve">
     <value>Ciphertext only</value>
+  </data>
+  <data name="CoresUsedCaption" xml:space="preserve">
+    <value>Cores used</value>
   </data>
   <data name="CurrentlyAnalyzedKeysLabel" xml:space="preserve">
     <value>Currently analyzed keys</value>
@@ -141,20 +147,41 @@
   <data name="EndTimeLabel" xml:space="preserve">
     <value>End time</value>
   </data>
+  <data name="ExceptionMessage" xml:space="preserve">
+    <value>Exception occured: {0}</value>
+  </data>
+  <data name="ExpertModeCaption" xml:space="preserve">
+    <value>Setting mode</value>
+  </data>
+  <data name="GeneralCaption" xml:space="preserve">
+    <value>General</value>
+  </data>
+  <data name="GramsTypeCaption" xml:space="preserve">
+    <value>Select type of grams</value>
+  </data>
   <data name="KeyCaption" xml:space="preserve">
     <value>Key</value>
+  </data>
+  <data name="KeyFormatCaption" xml:space="preserve">
+    <value>Select format of key</value>
   </data>
   <data name="KeyLabel" xml:space="preserve">
     <value>Key</value>
   </data>
   <data name="KeyTooltip" xml:space="preserve">
-    <value />
+    <value>Key of the M-209</value>
   </data>
   <data name="KnownPlaintextCaption" xml:space="preserve">
     <value>Known plaintext</value>
   </data>
   <data name="KnownPlaintextTooltip" xml:space="preserve">
     <value>Known plaintext</value>
+  </data>
+  <data name="LanguageCaption" xml:space="preserve">
+    <value>Select language of the ciphertext</value>
+  </data>
+  <data name="LetterCountCaption" xml:space="preserve">
+    <value>Letter count of alphabet</value>
   </data>
   <data name="LocalLabel" xml:space="preserve">
     <value>Analysis</value>
@@ -163,13 +190,16 @@
     <value>M-209 Analyzer</value>
   </data>
   <data name="M209AnalyzerTooltip" xml:space="preserve">
-    <value>Analyze the Hagelin 209</value>
+    <value>Analyze the Hagelin M-209</value>
+  </data>
+  <data name="NoCiphertextGiven" xml:space="preserve">
+    <value>No ciphertext given</value>
   </data>
   <data name="PlaintextCaption" xml:space="preserve">
     <value>Plain text</value>
   </data>
   <data name="PlaintextTooltip" xml:space="preserve">
-    <value />
+    <value>Plain text</value>
   </data>
   <data name="ScoreLabel" xml:space="preserve">
     <value>Score</value>
